@@ -2,6 +2,7 @@ const express = require('express');
 const mongoose = require('mongoose');
 const session = require('express-session');
 const cors = require('cors');
+const path = require('path');
 require('dotenv').config();
 
 const authRoutes = require('./routes/auth');
@@ -15,8 +16,10 @@ const authMiddleware = require('./middleware/auth');
 
 const app = express();
 
+const isProduction = process.env.NODE_ENV === 'production';
+
 app.use(cors({
-  origin: 'http://localhost:5173',
+  origin: isProduction ? false : 'http://localhost:5173',
   credentials: true
 }));
 app.use(express.json());
@@ -24,7 +27,7 @@ app.use(session({
   secret: process.env.SESSION_SECRET,
   resave: false,
   saveUninitialized: false,
-  cookie: { secure: false, maxAge: 24 * 60 * 60 * 1000 }
+  cookie: { secure: isProduction, maxAge: 24 * 60 * 60 * 1000 }
 }));
 
 app.use('/api/auth', authRoutes);
@@ -34,6 +37,13 @@ app.use('/api/service-packages', authMiddleware, servicePackageRoutes);
 app.use('/api/payments', authMiddleware, paymentRoutes);
 app.use('/api/reports', authMiddleware, reportRoutes);
 app.use('/api/dashboard', authMiddleware, dashboardRoutes);
+
+if (isProduction) {
+  app.use(express.static(path.join(__dirname, 'public')));
+  app.get('*', (req, res) => {
+    res.sendFile(path.join(__dirname, 'public', 'index.html'));
+  });
+}
 
 mongoose.connect(process.env.MONGO_URI)
   .then(() => console.log('MongoDB connected'))
