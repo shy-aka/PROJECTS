@@ -1,0 +1,35 @@
+{
+  "name": "shyakatv-smartpark",
+  "version": "1.0.0",
+  "description": "SmartPark Car Wash Sales Management System — includes frontend (React) and backend (Express)",
+  "type": "module",
+  "bin": {
+    "shyakatv-smartpark": "setup.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shy-aka/PROJECTS.git"
+  },
+  "keywords": [
+    "smartpark",
+    "car-wash",
+    "management",
+    "react",
+    "vite",
+    "express",
+    "mongodb"
+  ],
+  "author": "SHYAKA Douglas <douglasshyaka@gmail.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shy-aka/PROJECTS/issues"
+  },
+  "homepage": "https://github.com/shy-aka/PROJECTS#readme",
+  "dependencies": {
+    "@shyakatv/smartpark-backend": "1.0.0",
+    "@shyakatv/smartpark-frontend": "1.0.0"
+  }
+}

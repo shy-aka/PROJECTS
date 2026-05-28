@@ -1,17 +1,19 @@
 {
-  "name": "backend-project",
+  "name": "@shyakatv/smartpark-backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "SmartPark Car Wash - Express backend API",
+  "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "seed": "node seed.js",
-    "build": "cd ../frontend-project && npm install && npm run build && rm -rf ../backend-project/public && cp -r dist ../backend-project/public",
-    "heroku-postbuild": "cd ../frontend-project && npm install && npm run build && rm -rf ../backend-project/public && cp -r dist ../backend-project/public",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shy-aka/PROJECTS.git"
+  },
+  "keywords": ["smartpark", "car-wash", "express", "mongodb"],
+  "author": "SHYAKA Douglas <douglasshyaka@gmail.com>",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {

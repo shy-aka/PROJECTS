@@ -1,7 +1,7 @@
 {
-  "name": "frontend-project",
-  "private": true,
-  "version": "0.0.0",
+  "name": "@shyakatv/smartpark-frontend",
+  "version": "1.0.0",
+  "description": "SmartPark Car Wash - React frontend",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,6 +9,13 @@
     "lint": "eslint .",
     "preview": "vite preview"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shy-aka/PROJECTS.git"
+  },
+  "keywords": ["smartpark", "car-wash", "react", "vite"],
+  "author": "SHYAKA Douglas <douglasshyaka@gmail.com>",
+  "license": "ISC",
   "dependencies": {
     "@tailwindcss/vite": "^4.3.0",
     "axios": "^1.16.1",
