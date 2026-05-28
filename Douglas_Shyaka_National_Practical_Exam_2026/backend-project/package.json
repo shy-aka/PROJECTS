@@ -1,0 +1,39 @@
+{
+  "name": "@shyakatv/backend",
+  "version": "1.0.1",
+  "description": "Backend API server for inventory management system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "postinstall": "node -e \"if (!require('fs').existsSync('.env')) require('fs').copyFileSync('.env.example', '.env')\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shy-aka/PROJECTS.git"
+  },
+  "keywords": [
+    "inventory",
+    "management",
+    "api",
+    "express",
+    "mongodb"
+  ],
+  "author": "SHYAKA Douglas <douglasshyaka@gmail.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shy-aka/PROJECTS/issues"
+  },
+  "homepage": "https://github.com/shy-aka/PROJECTS#readme",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "mongoose": "^9.6.2"
+  }
+}
