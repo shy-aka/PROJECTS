@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+@media print {
+  .screen-only {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+}
