@@ -1,6 +1,6 @@
 {
   "name": "shyakatv-smartpark",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SmartPark Car Wash Sales Management System — includes frontend (React) and backend (Express)",
   "type": "module",
   "bin": {
@@ -29,7 +29,7 @@
   },
   "homepage": "https://github.com/shy-aka/PROJECTS#readme",
   "dependencies": {
-    "@shyakatv/smartpark-backend": "1.0.0",
-    "@shyakatv/smartpark-frontend": "1.0.0"
+    "@shyakatv/smartpark-backend": "^1.0.0",
+    "@shyakatv/smartpark-frontend": "^1.0.0"
   }
 }

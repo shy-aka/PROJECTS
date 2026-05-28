@@ -1,11 +1,12 @@
 {
   "name": "@shyakatv/smartpark-backend",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SmartPark Car Wash - Express backend API",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "seed": "node seed.js",
+    "postinstall": "node -e \"const fs=require('fs');if(!fs.existsSync('.env')){fs.copyFileSync('.env.example','.env');console.log('Auto-created .env from .env.example')}\"",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
